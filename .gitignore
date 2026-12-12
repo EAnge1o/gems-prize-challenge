@@ -1,0 +1,33 @@
+# Competition data and the official baseline (not redistributed)
+gems-prize-reference-solution/
+gems/data/
+data/
+input/
+
+# Training outputs and large rasters
+gems/outputs/
+outputs/
+*.tif
+*.tiff
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
