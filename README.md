@@ -73,3 +73,7 @@ python gems/compose_submission.py --out gems/outputs/final_submission.tif
 这不是一份获奖方案，也没有把本地 CV 分数包装成榜单名次。它更像一份可复现的实验骨架：指标实现、验证设计、DEM 特征和指标感知后处理，是我认为最值得分享的部分。
 
 如果你也在做地质填图、断层预测或稀疏线状目标分割，欢迎开 issue 交流。比赛数据请从官方渠道获取，不要在本仓库分发。
+
+## License
+
+代码以 [Apache License 2.0](LICENSE) 发布。比赛数据不包含在本仓库，仍遵循 DrivenData / 主办方条款。
